@@ -1,0 +1,14 @@
+$kruskal
+
+	Kruskal-Wallis rank sum test
+
+data:  Value by season
+Kruskal-Wallis chi-squared = 21.443, df = 2, p-value = 2.207e-05
+
+
+$dunn
+       Comparison         Z      P.unadj        P.adj
+1 autumn - summer  2.286204 2.224235e-02 2.224235e-02
+2 autumn - winter -2.344327 1.906143e-02 3.812286e-02
+3 summer - winter -4.630531 3.647293e-06 1.094188e-05
+

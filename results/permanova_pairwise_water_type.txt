@@ -1,0 +1,4 @@
+                  Groups measure        F         R2 p.value p.adjusted Significance
+1 freshwater vs brackish    bray 2.049775 0.08523052   0.057      0.057             
+2   freshwater vs marine    bray 7.223067 0.24717006   0.001      0.003           **
+3     brackish vs marine    bray 2.380074 0.09762375   0.042      0.057             

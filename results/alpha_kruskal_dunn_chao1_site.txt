@@ -1,0 +1,26 @@
+$kruskal
+
+	Kruskal-Wallis rank sum test
+
+data:  Value by Site
+Kruskal-Wallis chi-squared = 12.694, df = 5, p-value = 0.02642
+
+
+$dunn
+                        Comparison          Z     P.unadj      P.adj
+1     Cobden-Bridge - Empress-Dock  1.8083889 0.070546000 0.63491400
+2    Cobden-Bridge - Itchen-Bridge  1.3973914 0.162295906 1.00000000
+3     Empress-Dock - Itchen-Bridge -0.4109975 0.681074391 1.00000000
+4   Cobden-Bridge - Nature-Reserve -1.0137938 0.310681176 1.00000000
+5    Empress-Dock - Nature-Reserve -2.8221826 0.004769801 0.07154701
+6   Itchen-Bridge - Nature-Reserve -2.4111851 0.015900774 0.22261084
+7   Cobden-Bridge - Northam-Bridge -0.4383973 0.661098304 1.00000000
+8    Empress-Dock - Northam-Bridge -2.2467862 0.024653697 0.32049806
+9   Itchen-Bridge - Northam-Bridge -1.8357887 0.066388915 0.73027806
+10 Nature-Reserve - Northam-Bridge  0.5753965 0.565023201 1.00000000
+11       Cobden-Bridge - Woodmills -0.4383973 0.661098304 1.00000000
+12        Empress-Dock - Woodmills -2.2467862 0.024653697 0.29584436
+13       Itchen-Bridge - Woodmills -1.8357887 0.066388915 0.66388915
+14      Nature-Reserve - Woodmills  0.5753965 0.565023201 1.00000000
+15      Northam-Bridge - Woodmills  0.0000000 1.000000000 1.00000000
+

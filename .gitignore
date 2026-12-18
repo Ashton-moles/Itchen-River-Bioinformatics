@@ -1,0 +1,19 @@
+# Raw data and large files (not shared)
+*.fastq
+*.fastq.gz
+filtered_reads/
+classifiers/
+metadata.csv
+ASV_count_table.tsv
+ASV_taxonomy_table.tsv
+rep-seqs.fasta
+
+# R session files (can contain personal file paths)
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

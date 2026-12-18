@@ -1,0 +1,4 @@
+            Groups measure         F        R2 p.value p.adjusted Significance
+1 summer vs autumn    bray  3.513424 0.1377088   0.004     0.0040           **
+2 summer vs winter    bray 16.338218 0.4261601   0.001     0.0015           **
+3 autumn vs winter    bray  9.989419 0.3122726   0.001     0.0015           **

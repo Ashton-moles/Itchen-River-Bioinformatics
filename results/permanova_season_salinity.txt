@@ -1,0 +1,5 @@
+         Df SumOfSqs        R2        F Pr(>F) Significance
+season    2 2.917625 0.2924955 10.89938  0.001          ***
+salinity  1 2.068633 0.2073830 15.45560  0.001          ***
+Residual 32 4.282995 0.4293755       NA     NA         <NA>
+Total    35 9.974941 1.0000000       NA     NA         <NA>

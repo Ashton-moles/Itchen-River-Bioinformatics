@@ -1,0 +1,9 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	LEfSe	marine	5.023080023531235	2.3483988731479706e-4	0.004813609409120896	**
+brackish - freshwater - marine	d__Bacteria|p__Actinomycetota|c__Actinobacteria	LEfSe	freshwater	4.585039573755073	2.666170525296613e-5	0.0018514855612923767	**
+brackish - freshwater - marine	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	LEfSe	marine	4.205029629668774	2.7028986296239077e-5	0.0018514855612923767	**
+brackish - freshwater - marine	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	LEfSe	freshwater	3.753417767175081	2.459508457215056e-4	0.004813609409120896	**
+brackish - freshwater - marine	d__Bacteria|p__Acidobacteriota|c__Vicinamibacteria	LEfSe	freshwater	3.247290055226767	1.56242765354501e-4	0.004724066840223879	**
+brackish - freshwater - marine	d__Bacteria|p__Patescibacteria|c__Microgenomatia	LEfSe	freshwater	3.2367921881724584	2.840783188917969e-4	0.004864841211022022	**
+brackish - freshwater - marine	d__Bacteria|p__Marinimicrobia (SAR406 clade)|c__uncl. Marinimicrobia (SAR406 clade)	LEfSe	marine	3.160506737684696	1.3609275086240877e-4	0.004724066840223879	**
+brackish - freshwater - marine	d__Bacteria|p__Thermodesulfobacteriota|c__Syntrophobacteria	LEfSe	brackish	2.6416867927263885	1.7241119854831676e-4	0.004724066840223879	**

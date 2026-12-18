@@ -1,0 +1,151 @@
+by_group	Taxa	Env	Correlation	Pvalue	AdjPvalue	Significance
+All	d__Bacteria|p__Bacteroidota|c__Bacteroidia	salinity	-0.504923097769931	0.00168565970166418	0.005381696877307692	**
+All	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	salinity	-0.416500419164797	0.0115107212114507	0.029264545452840764	*
+All	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	salinity	0.880880367355955	1.38206202058978e-12	6.9103101029489e-11	***
+All	d__Bacteria|p__Actinomycetota|c__Actinobacteria	salinity	-0.48085462484539	0.00299133147348782	0.008798033745552412	**
+All	d__Bacteria|p__Bacillota|c__Clostridia	salinity	-0.648432976437653	1.89736686150856e-5	1.1443668755617501e-4	***
+All	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	salinity	0.39886736680831397	0.0159655095689399	0.036843483620630536	*
+All	d__Bacteria|p__Campylobacterota|c__Campylobacteria	salinity	-0.5080120996426	0.00156127076962771	0.005204235898759034	**
+All	d__Bacteria|p__Bacillota|c__Bacilli	salinity	-0.621049255223586	5.30632352442399e-5	2.947957513568883e-4	***
+All	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia	salinity	0.499646052904123	0.00191836542157493	0.005994891942421656	**
+All	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	salinity	0.930324821138973	2.24161666452022e-16	3.3624249967803297e-14	***
+All	d__Bacteria|p__Bacillota|c__Negativicutes	salinity	-0.56591456972913	3.21616976001612e-4	0.001507579575007556	**
+All	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia	salinity	-0.223323465053417	0.190446508627927	0.2596997844926277	
+All	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	salinity	-0.324433184669204	0.0535473604438225	0.0933965589136439	
+All	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	salinity	-0.55566997039516	4.34428460974655e-4	0.001916596151358772	**
+All	d__Bacteria|p__Patescibacteria|c__Parcubacteria	salinity	-0.849565513105398	5.68019111721931e-11	2.1300716689572413e-9	***
+All	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	salinity	0.441523624932073	0.00702336472502226	0.01881258408488105	*
+All	d__Bacteria|p__Patescibacteria|c__Saccharimonadia	salinity	-0.460686534965645	0.00469133962070935	0.013277376285026463	*
+All	d__Bacteria|p__Myxococcota|c__Polyangiia	salinity	-0.589349058988759	1.55601974855533e-4	8.048378009768948e-4	***
+All	d__Bacteria|p__Chloroflexota|c__Anaerolineae	salinity	-0.196769243428308	0.250045919312352	0.32614685127698084	
+All	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	salinity	-0.527283806471299	9.51882417679339e-4	0.003482496650046362	**
+All	d__Bacteria|p__Planctomycetota|c__Planctomycetes	salinity	0.366260987173658	0.0280214110160318	0.05858397069098229	
+All	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	salinity	-0.569520462002036	2.88639762395448e-4	0.0013966440115908774	**
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobulbia	salinity	0.40832235435437497	0.013424671521018	0.032479044002462903	*
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobacteria	salinity	0.336903749443329	0.0445104013631427	0.08324173166274722	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia	salinity	0.478146130576368	0.00318268057844854	0.00918080936090925	**
+All	d__Bacteria|p__Bacteroidota|c__Bacteroidia	temperature_degC	0.300310407100766	0.0751406836994082	0.12565534414707602	
+All	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	temperature_degC	-0.65363953298092	1.54238862243412e-5	1.0059056233266e-4	***
+All	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	temperature_degC	0.663185482347526	1.04412372060941e-5	7.4580265757815e-5	***
+All	d__Bacteria|p__Actinomycetota|c__Actinobacteria	temperature_degC	-0.0188339001016804	0.913182789208252	0.9444608617835559	
+All	d__Bacteria|p__Bacillota|c__Clostridia	temperature_degC	-0.826240617474402	5.44578789300931e-10	1.3614469732523275e-8	***
+All	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	temperature_degC	0.354232121090509	0.0340349472363393	0.06717423796645913	
+All	d__Bacteria|p__Campylobacterota|c__Campylobacteria	temperature_degC	-0.752582008172625	1.19812860088177e-7	1.4976607511022124e-6	***
+All	d__Bacteria|p__Bacillota|c__Bacilli	temperature_degC	-0.890324478029629	3.65880599188495e-13	2.7441044939137127e-11	***
+All	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia	temperature_degC	0.206269905908129	0.227442339975511	0.3046102767529165	
+All	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	temperature_degC	0.284578810215634	0.0925307148638189	0.14610112873234565	
+All	d__Bacteria|p__Bacillota|c__Negativicutes	temperature_degC	-0.779777970968689	2.08168727878218e-8	3.12253091817327e-7	***
+All	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia	temperature_degC	-0.641425875107726	2.49221597818642e-5	1.4378169104921652e-4	***
+All	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	temperature_degC	-0.805417287868205	3.14239881798959e-9	5.2373313633159834e-8	***
+All	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	temperature_degC	-0.325615227025724	0.0526325857352623	0.0933965589136439	
+All	d__Bacteria|p__Patescibacteria|c__Parcubacteria	temperature_degC	-0.695614385660541	2.48505654198246e-6	2.192696948808053e-5	***
+All	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	temperature_degC	0.504908561991547	0.00168626502155641	0.005381696877307692	**
+All	d__Bacteria|p__Patescibacteria|c__Saccharimonadia	temperature_degC	-0.773719948278828	3.13830464146675e-8	4.279506329272841e-7	***
+All	d__Bacteria|p__Myxococcota|c__Polyangiia	temperature_degC	-0.394088588938148	0.0173960857510966	0.03894646063678343	*
+All	d__Bacteria|p__Chloroflexota|c__Anaerolineae	temperature_degC	-0.0366422785343854	0.831977728727279	0.8727039112523907	
+All	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	temperature_degC	-0.655215817334965	1.44751115248041e-5	9.869394221457341e-5	***
+All	d__Bacteria|p__Planctomycetota|c__Planctomycetes	temperature_degC	0.177344450144383	0.300788197849255	0.3791447872049432	
+All	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	temperature_degC	-0.745353271486423	1.83830680996444e-7	1.969614439247614e-6	***
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobulbia	temperature_degC	0.232209175758346	0.172946389464963	0.24473545679004194	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobacteria	temperature_degC	0.0587977903772555	0.733381242579151	0.7857656170490904	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia	temperature_degC	0.403613763373432	0.0146437095618594	0.03476413077690375	*
+All	d__Bacteria|p__Bacteroidota|c__Bacteroidia	nitrite_uM	0.339918914404891	0.0425212975793861	0.0807366409735179	
+All	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	nitrite_uM	-0.0440182766855255	0.798790886833841	0.8497775391849373	
+All	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	nitrite_uM	-0.138876375858719	0.419219212684956	0.4912725148651828	
+All	d__Bacteria|p__Actinomycetota|c__Actinobacteria	nitrite_uM	0.186627196473719	0.275777022003889	0.3505640110218928	
+All	d__Bacteria|p__Bacillota|c__Clostridia	nitrite_uM	0.188042988998692	0.272085178125511	0.34882715144296284	
+All	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	nitrite_uM	-0.13784670856783	0.422709554312773	0.4915227375729919	
+All	d__Bacteria|p__Campylobacterota|c__Campylobacteria	nitrite_uM	0.199626746021199	0.243095579942473	0.32269324771124736	
+All	d__Bacteria|p__Bacillota|c__Bacilli	nitrite_uM	0.069777922125038	0.685929214463504	0.7522428477715928	
+All	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia	nitrite_uM	-0.331295450843692	0.0484092377780898	0.08748657429775265	
+All	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	nitrite_uM	-0.408570144145846	0.0133629662731659	0.032479044002462903	*
+All	d__Bacteria|p__Bacillota|c__Negativicutes	nitrite_uM	0.131112368928342	0.445934451130915	0.5106119669437957	
+All	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia	nitrite_uM	0.264255373921998	0.119373942441403	0.1812415535215606	
+All	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	nitrite_uM	0.0621776520916725	0.718661190737767	0.7755336590695328	
+All	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	nitrite_uM	0.197901917878749	0.247275214146027	0.32536212387635133	
+All	d__Bacteria|p__Patescibacteria|c__Parcubacteria	nitrite_uM	0.228001291666868	0.181084730336775	0.2538570986029556	
+All	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	nitrite_uM	-0.324892311282474	0.0531905513408957	0.0933965589136439	
+All	d__Bacteria|p__Patescibacteria|c__Saccharimonadia	nitrite_uM	0.375813058157605	0.0238946956596124	0.051202919270597995	
+All	d__Bacteria|p__Myxococcota|c__Polyangiia	nitrite_uM	0.257711421992244	0.129150264309467	0.19117840987001472	
+All	d__Bacteria|p__Chloroflexota|c__Anaerolineae	nitrite_uM	-0.00953162227622195	0.956000974027573	0.956460198180333	
+All	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	nitrite_uM	0.00943204440394009	0.956460198180333	0.956460198180333	
+All	d__Bacteria|p__Planctomycetota|c__Planctomycetes	nitrite_uM	-0.223983671959119	0.189105005995231	0.2596997844926277	
+All	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	nitrite_uM	0.156222626729725	0.36289662241971	0.4461843718275123	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobulbia	nitrite_uM	0.144970469396105	0.398895839287291	0.48253528946043267	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobacteria	nitrite_uM	0.226897351255529	0.183264052918331	0.2545334068310153	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia	nitrite_uM	-0.0939813342274497	0.585618341957854	0.6555429201020753	
+All	d__Bacteria|p__Bacteroidota|c__Bacteroidia	nitrite_plus_nitrate_uM	0.71994851994852	1.9694037452442e-6	1.9694037452442e-5	***
+All	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	nitrite_plus_nitrate_uM	0.14028314028314	0.413005719069005	0.4887409698293728	
+All	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	nitrite_plus_nitrate_uM	-0.714800514800515	2.38150930733643e-6	2.192696948808053e-5	***
+All	d__Bacteria|p__Actinomycetota|c__Actinobacteria	nitrite_plus_nitrate_uM	0.6998712998713	4.21129409516008e-6	3.509411745966734e-5	***
+All	d__Bacteria|p__Bacillota|c__Clostridia	nitrite_plus_nitrate_uM	0.383526383526384	0.0215872206877893	0.046928740625628906	*
+All	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	nitrite_plus_nitrate_uM	-0.398198198198198	0.0167827602924494	0.03814263702829409	*
+All	d__Bacteria|p__Campylobacterota|c__Campylobacteria	nitrite_plus_nitrate_uM	0.318146718146718	0.0590985924128987	0.10189412484982534	
+All	d__Bacteria|p__Bacillota|c__Bacilli	nitrite_plus_nitrate_uM	0.33625129847753	0.0449505350978835	0.08324173166274722	
+All	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia	nitrite_plus_nitrate_uM	-0.555469755469756	5.393974714641e-4	0.0021867465059355407	**
+All	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	nitrite_plus_nitrate_uM	-0.810843441545812	2.03200820855381e-9	3.8100153910383934e-8	***
+All	d__Bacteria|p__Bacillota|c__Negativicutes	nitrite_plus_nitrate_uM	0.38982430095632	0.0187617811257841	0.04138628189511199	*
+All	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia	nitrite_plus_nitrate_uM	0.158182637562897	0.356831132332313	0.4423526433871649	
+All	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	nitrite_plus_nitrate_uM	0.0306998524830486	0.858927069382376	0.8947156972733084	
+All	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	nitrite_plus_nitrate_uM	0.597850570772707	1.17905317096551e-4	6.316356273029517e-4	***
+All	d__Bacteria|p__Patescibacteria|c__Parcubacteria	nitrite_plus_nitrate_uM	0.648300742393891	1.90727812593625e-5	1.1443668755617501e-4	***
+All	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	nitrite_plus_nitrate_uM	-0.158763018422425	0.355046849902974	0.4423526433871649	
+All	d__Bacteria|p__Patescibacteria|c__Saccharimonadia	nitrite_plus_nitrate_uM	0.287314934000778	0.0893030598624436	0.14250488275921852	
+All	d__Bacteria|p__Myxococcota|c__Polyangiia	nitrite_plus_nitrate_uM	0.486155928217363	0.00264561332200374	0.00793683996601122	**
+All	d__Bacteria|p__Chloroflexota|c__Anaerolineae	nitrite_plus_nitrate_uM	0.140484459891416	0.413800687788869	0.4887409698293728	
+All	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	nitrite_plus_nitrate_uM	0.233249204346485	0.170975809386692	0.24425115626670285	
+All	d__Bacteria|p__Planctomycetota|c__Planctomycetes	nitrite_plus_nitrate_uM	-0.282989925694517	0.0944456568492091	0.14757133882688922	
+All	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	nitrite_plus_nitrate_uM	0.355927382590256	0.0331286647897936	0.0662573295795872	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobulbia	nitrite_plus_nitrate_uM	-0.298205774201612	0.077307014839277	0.12627902344933858	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobacteria	nitrite_plus_nitrate_uM	-0.264086247977786	0.11961942532423	0.1812415535215606	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia	nitrite_plus_nitrate_uM	-0.346035026917152	0.0387069325504297	0.07540311535797993	
+All	d__Bacteria|p__Bacteroidota|c__Bacteroidia	phosphate_uM	0.238610038610039	0.160642592733047	0.2316960472111255	
+All	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	phosphate_uM	-0.289317889317889	0.0872165414233181	0.14067184100535177	
+All	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	phosphate_uM	-0.0136422136422136	0.937315831621968	0.9564447261448653	
+All	d__Bacteria|p__Actinomycetota|c__Actinobacteria	phosphate_uM	0.258687258687259	0.127506339655103	0.19117840987001472	
+All	d__Bacteria|p__Bacillota|c__Clostridia	phosphate_uM	0.192535392535393	0.259519483960014	0.3355855396034664	
+All	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	phosphate_uM	-0.422908622908623	0.010731070549084	0.027752768661424138	*
+All	d__Bacteria|p__Campylobacterota|c__Campylobacteria	phosphate_uM	0.3003861003861	0.0753932064882456	0.12565534414707602	
+All	d__Bacteria|p__Bacillota|c__Bacilli	phosphate_uM	0.0695159652288922	0.687048467631388	0.7522428477715928	
+All	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia	phosphate_uM	-0.535392535392536	9.13994420193929e-4	0.0034274790757272337	**
+All	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	phosphate_uM	-0.149992377362798	0.38258250818905	0.4665640343768902	
+All	d__Bacteria|p__Bacillota|c__Negativicutes	phosphate_uM	0.278999499690408	0.0993886769297122	0.15369383030367867	
+All	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia	phosphate_uM	0.0736212112985982	0.66958484508345	0.7439831612038333	
+All	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	phosphate_uM	0.209997310262198	0.218966823116253	0.2959011123192608	
+All	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	phosphate_uM	0.366046721911212	0.0281203059316715	0.05858397069098229	
+All	d__Bacteria|p__Patescibacteria|c__Parcubacteria	phosphate_uM	-0.0175077245761654	0.919275238802661	0.9444608617835559	
+All	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	phosphate_uM	-0.341495128911872	0.0415104071330211	0.07982770602504058	
+All	d__Bacteria|p__Patescibacteria|c__Saccharimonadia	phosphate_uM	0.240180345993479	0.158252007441472	0.23046408850699807	
+All	d__Bacteria|p__Myxococcota|c__Polyangiia	phosphate_uM	0.00978751007801843	0.954820958319313	0.956460198180333	
+All	d__Bacteria|p__Chloroflexota|c__Anaerolineae	phosphate_uM	-0.402913608945083	0.0148326957981456	0.03476413077690375	*
+All	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	phosphate_uM	-0.141146339495781	0.411582004643529	0.4887409698293728	
+All	d__Bacteria|p__Planctomycetota|c__Planctomycetes	phosphate_uM	-0.410567351212537	0.0128742989165553	0.03218574729138825	*
+All	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	phosphate_uM	0.102823466081629	0.550672231768562	0.6257638997370023	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobulbia	phosphate_uM	-0.0654663213973074	0.704433326484544	0.7656883983527653	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobacteria	phosphate_uM	0.10047873883126	0.559842933337484	0.6314018045159595	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia	phosphate_uM	0.0381050476069483	0.825371577090488	0.8718713842505155	
+All	d__Bacteria|p__Bacteroidota|c__Bacteroidia	silicate_uM	0.300900900900901	0.0748756911092972	0.12565534414707602	
+All	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	silicate_uM	0.457142857142857	0.00548573092081906	0.015238141446719611	*
+All	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	silicate_uM	-0.818532818532819	1.38457561699691e-7	1.59758725038105e-6	***
+All	d__Bacteria|p__Actinomycetota|c__Actinobacteria	silicate_uM	0.436036036036036	0.0083574766797419	0.02199335968353132	*
+All	d__Bacteria|p__Bacillota|c__Clostridia	silicate_uM	0.694208494208494	5.24698578847697e-6	4.142357201429186e-5	***
+All	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	silicate_uM	-0.451222651222651	0.00618839457708532	0.016877439755687236	*
+All	d__Bacteria|p__Campylobacterota|c__Campylobacteria	silicate_uM	0.528700128700129	0.00108238625697454	0.0038656652034805	**
+All	d__Bacteria|p__Bacillota|c__Bacilli	silicate_uM	0.677909394250641	5.56282723301923e-6	4.1721204247644225e-5	***
+All	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia	silicate_uM	-0.491377091377091	0.00262668817570788	0.00793683996601122	**
+All	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata	silicate_uM	-0.826454096605253	5.34249182162986e-10	1.3614469732523275e-8	***
+All	d__Bacteria|p__Bacillota|c__Negativicutes	silicate_uM	0.543532358656129	6.12731152223425e-4	0.0024186756008819405	**
+All	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia	silicate_uM	0.257159405899649	0.13000131871161	0.19117840987001472	
+All	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	silicate_uM	0.358981888488757	0.0315455421917707	0.06481960724336445	
+All	d__Bacteria|p__Patescibacteria|c__Gracilibacteria	silicate_uM	0.509685308990295	0.00149732181114654	0.005104506174363204	**
+All	d__Bacteria|p__Patescibacteria|c__Parcubacteria	silicate_uM	0.813079326640154	1.69100661929213e-9	3.62358561276885e-8	***
+All	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	silicate_uM	-0.550000456677686	5.10961150704537e-4	0.0021867465059355407	**
+All	d__Bacteria|p__Patescibacteria|c__Saccharimonadia	silicate_uM	0.571281509290655	2.73661036527263e-4	0.0013683051826363151	**
+All	d__Bacteria|p__Myxococcota|c__Polyangiia	silicate_uM	0.532131468978581	8.3657873974897e-4	0.0032176105374960387	**
+All	d__Bacteria|p__Chloroflexota|c__Anaerolineae	silicate_uM	0.136567606920466	0.42706797528572	0.4927707407142923	
+All	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	silicate_uM	0.548324258962874	5.35776101465041e-4	0.0021867465059355407	**
+All	d__Bacteria|p__Planctomycetota|c__Planctomycetes	silicate_uM	-0.357732255795984	0.0321855574477613	0.06524099482654318	
+All	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	silicate_uM	0.561837964666545	3.62918133177564e-4	0.0016496278780798366	**
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobulbia	silicate_uM	-0.331874168063085	0.0479946696353384	0.08748657429775265	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfobacteria	silicate_uM	-0.298067395804101	0.077451134382261	0.12627902344933858	
+All	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia	silicate_uM	-0.510556144625531	0.00146495944755	0.005104506174363204	**

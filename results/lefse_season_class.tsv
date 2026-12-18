@@ -1,0 +1,17 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria	LEfSe	summer	5.01092775321142	9.34755813117864e-4	0.00800384664982171	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia	LEfSe	winter	4.815395745416589	2.7126960436095817e-6	1.2387978599150422e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli	LEfSe	winter	4.487720431611407	2.2587776491036463e-6	1.2387978599150422e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	LEfSe	winter	4.3843112994485	5.618915524888917e-5	8.55323807677535e-4	***
+autumn - summer - winter	d__Bacteria|p__Campylobacterota|c__Campylobacteria	LEfSe	winter	4.344574174383177	2.8654209125760973e-5	6.542711083715422e-4	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Coriobacteriia	LEfSe	winter	3.855942654389626	8.2574827039042e-7	1.1312751304348754e-4	***
+autumn - summer - winter	d__Bacteria|p__Patescibacteria|c__Parcubacteria	LEfSe	winter	3.749735176650598	1.3738599487297872e-4	0.0017110801179634624	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Negativicutes	LEfSe	winter	3.738721178153837	5.382057066876344e-5	8.55323807677535e-4	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Thermoleophilia	LEfSe	winter	3.5512235526808302	1.5165338607803274e-4	0.001731376157724207	**
+autumn - summer - winter	d__Bacteria|p__uncl. Bacteria|c__uncl. Bacteria	LEfSe	summer	3.5477676157763858	4.366222922828478e-5	8.545322006107165e-4	***
+autumn - summer - winter	d__Bacteria|p__Cyanobacteriota|c__Cyanobacteriia	LEfSe	summer	3.5383877929065526	3.234546585451558e-4	0.0030367340694348326	**
+autumn - summer - winter	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria	LEfSe	winter	3.468879223195411	8.912356853703463e-6	2.4419857779147487e-4	***
+autumn - summer - winter	d__Archaea|p__Methanobacteriota|c__Methanobacteria	LEfSe	winter	3.2848537504367314	7.713669399599615e-6	2.4419857779147487e-4	***
+autumn - summer - winter	d__Archaea|p__Thermoproteota|c__Nitrososphaeria	LEfSe	winter	3.1426673230968323	3.324891316899452e-4	0.0030367340694348326	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__MB-A2-108	LEfSe	winter	3.138588967078082	2.0489955916095474e-4	0.0021593261234654462	**
+autumn - summer - winter	d__Bacteria|p__Gemmatimonadota|c__BD2-11 terrestrial group	LEfSe	autumn	3.1272294992721403	1.2588093208570726e-4	0.0017110801179634624	**

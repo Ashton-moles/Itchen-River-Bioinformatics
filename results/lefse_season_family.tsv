@@ -1,0 +1,85 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Rhodobacterales|f__Paracoccaceae	LEfSe	summer	4.8024654790945736	8.258754698871843e-5	9.752359272072069e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae	LEfSe	winter	4.5619818802787	6.133713944240961e-7	6.989694453711987e-5	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Mycobacteriales|f__Mycobacteriaceae	LEfSe	autumn	4.446913997384523	8.92976117207711e-6	1.7560967683137083e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Moraxellaceae	LEfSe	winter	4.374857103331127	6.701292672536777e-7	6.989694453711987e-5	***
+autumn - summer - winter	d__Bacteria|p__Campylobacterota|c__Campylobacteria|o__Campylobacterales|f__Arcobacteraceae	LEfSe	winter	4.357379965355401	2.0074382343214517e-5	3.376146121358805e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Prevotellaceae	LEfSe	winter	4.345054993607096	1.3308228607426098e-6	8.206740974579427e-5	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Micrococcales|f__Microbacteriaceae	LEfSe	summer	4.33960935664685	1.1508727322381451e-4	0.0013306965966503553	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Oscillospirales|f__Ruminococcaceae	LEfSe	winter	4.266916197868833	4.1069771136540054e-7	6.989694453711987e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Sphingobacteriales|f__NS11-12 marine group	LEfSe	summer	4.237919264200587	4.553795260283534e-6	1.3785295353484084e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Bacteroidaceae	LEfSe	winter	4.122004141863291	2.2630394860589442e-6	8.458364316360629e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Carnobacteriaceae	LEfSe	winter	4.060433511304263	2.045670506363814e-6	8.458364316360629e-5	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Bifidobacteriales|f__Bifidobacteriaceae	LEfSe	winter	3.976159329478927	5.700310178786793e-7	6.989694453711987e-5	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Puniceispirillales|f__SAR116 clade	LEfSe	summer	3.9618690800086718	5.65313726136346e-4	0.004419001662051719	**
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Flavobacteriales|f__Crocinitomicaceae	LEfSe	summer	3.905049974874478	3.248060632263159e-4	0.0029552027064033664	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae	LEfSe	winter	3.82542365596832	6.854271787477817e-6	1.6029455262429087e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Aeromonadaceae	LEfSe	winter	3.824529878581823	5.275714095756362e-6	1.4640106615723903e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Halieaceae	LEfSe	summer	3.815485814036839	2.9248912192958703e-5	4.2718805966031787e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Burkholderiales|f__Oxalobacteraceae	LEfSe	winter	3.8136870024249596	5.647063700988881e-6	1.4924382638327756e-4	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Coriobacteriia|o__Coriobacteriales|f__Coriobacteriaceae	LEfSe	winter	3.807140779060494	8.2574827039042e-7	6.989694453711987e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Streptococcaceae	LEfSe	winter	3.771818503657803	1.2927217432622004e-6	8.206740974579427e-5	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudohongiellaceae	LEfSe	summer	3.7404283168804557	0.0014860324540648033	0.009818428714356736	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Thioglobaceae	LEfSe	autumn	3.6846698090261336	5.539800531427654e-4	0.004392270421346212	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Litorivicinaceae	LEfSe	summer	3.6188601154496562	1.3824551551293209e-5	2.4750406809573327e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Burkholderiales|f__Methylophilaceae	LEfSe	autumn	3.6099483399911017	4.6334613143126486e-4	0.003726914535425391	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Bacillaceae	LEfSe	winter	3.6039191046242083	2.286044409827197e-6	8.458364316360629e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Flavobacteriales|f__NS9 marine group	LEfSe	summer	3.603451043444615	6.931656329699064e-6	1.6029455262429087e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Erysipelotrichales|f__Erysipelatoclostridiaceae	LEfSe	winter	3.5485438279470265	1.8659436224481727e-5	3.2362459701835495e-4	***
+autumn - summer - winter	d__Bacteria|p__uncl. Bacteria|c__uncl. Bacteria|o__uncl. Bacteria|f__uncl. Bacteria	LEfSe	summer	3.5195330031212646	5.019928351783348e-5	6.795268866438435e-4	***
+autumn - summer - winter	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia|o__Fusobacteriales|f__Leptotrichiaceae	LEfSe	winter	3.5068500794572484	2.595282806011728e-4	0.0024006365955608483	**
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Sphingobacteriales|f__Sphingobacteriaceae	LEfSe	winter	3.4966170080394243	6.1002143718577413e-05	7.873532503211736e-4	***
+autumn - summer - winter	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales|f__DEV007	LEfSe	autumn	3.488070568423074	6.406056659015441e-5	7.900803212785711e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Caulobacterales|f__Caulobacteraceae	LEfSe	winter	3.4046682898962235	7.336523318449104e-5	8.851674873346202e-4	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Micromonosporales|f__Micromonosporaceae	LEfSe	winter	3.398477745373012	1.6358147409605751e-6	8.458364316360629e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Flavobacteriales|f__uncl. Flavobacteriales	LEfSe	summer	3.3860076729683457	3.0712870105848117e-6	1.0653526817966066e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Erysipelotrichales|f__Erysipelotrichaceae	LEfSe	winter	3.373314317150333	3.3033011689212654e-6	1.0784306757360602e-4	***
+autumn - summer - winter	d__Bacteria|p__Fibrobacterota|c__Fibrobacteria|o__Fibrobacterales|f__Fibrobacteraceae	LEfSe	winter	3.3712037865676123	8.912356853703463e-6	1.7560967683137083e-4	***
+autumn - summer - winter	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Opitutales|f__Puniceicoccaceae	LEfSe	autumn	3.3565691927235006	4.2072770252393467e-4	0.0034647919264643393	**
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Tannerellaceae	LEfSe	winter	3.351291730816373	1.2436516824034055e-5	2.3007556124463003e-4	***
+autumn - summer - winter	d__Bacteria|p__Patescibacteria|c__Parcubacteria|o__Candidatus Nomurabacteria|f__uncl. Candidatus Nomurabacteria	LEfSe	winter	3.34961825638524	8.768058649606826e-4	0.006238810962220242	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Propionibacteriales|f__Nocardioidaceae	LEfSe	winter	3.3110322668025147	5.811849617401047e-4	0.004479967413413307	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Negativicutes|o__Veillonellales-Selenomonadales|f__Selenomonadaceae	LEfSe	winter	3.2950520555065443	1.3791280933656168e-4	0.0015308321836358346	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae	LEfSe	winter	3.2947014746266956	9.176001131729288e-6	1.7560967683137083e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Negativicutes|o__Veillonellales-Selenomonadales|f__Veillonellaceae	LEfSe	winter	3.2856464504029232	8.717953622137663e-6	1.7560967683137083e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Oscillospirales|f__Oscillospiraceae	LEfSe	winter	3.2561219023999106	1.5255758268421343e-4	0.001628258815187278	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Hyphomicrobiales|f__Rhizobiaceae	LEfSe	winter	3.2511488599936964	1.873709390990634e-4	0.0018907431127269125	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__PeM15|f__uncl. PeM15	LEfSe	autumn	3.2296371750286172	7.391571554628203e-4	0.00546976295042487	**
+autumn - summer - winter	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Chthoniobacterales|f__Chthoniobacteraceae	LEfSe	winter	3.2285484884644395	2.114639818167012e-6	8.458364316360629e-5	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Hyphomicrobiales|f__Xanthobacteraceae	LEfSe	winter	3.1961470806597263	2.09969708392444e-5	3.427446710523718e-4	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Micrococcales|f__Micrococcaceae	LEfSe	winter	3.143954348836796	1.7614645882568634e-4	0.0018103941601528876	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__uncl. Alphaproteobacteria|f__uncl. Alphaproteobacteria	LEfSe	autumn	3.142883396600774	4.245150468460812e-4	0.0034647919264643393	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Thermoleophilia|o__Solirubrobacterales|f__67-14	LEfSe	winter	3.1266161951336127	3.772169816595185e-5	5.23388562052582e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Flavobacteriales|f__Weeksellaceae	LEfSe	winter	3.1052624961126387	1.4860859651020709e-4	0.0016172111973169596	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Christensenellales|f__Christensenellaceae	LEfSe	winter	3.105082752823057	8.815830842519622e-7	6.989694453711987e-5	***
+autumn - summer - winter	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales|f__Akkermansiaceae	LEfSe	winter	3.1027072032816148	2.6405614408376798e-5	4.0708655546247563e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Burkholderiales|f__Aquaspirillaceae	LEfSe	winter	3.0794870703641286	6.268748082666148e-4	0.004721786789364888	**
+autumn - summer - winter	d__Archaea|p__Methanobacteriota|c__Methanobacteria|o__Methanobacteriales|f__Methanobacteriaceae	LEfSe	winter	3.0710948243676546	7.713669399599615e-6	1.7124346067111143e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Monoglobales|f__Monoglobaceae	LEfSe	winter	3.062572827980214	6.269343242742739e-8	3.4794854997222204e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Paludibacteraceae	LEfSe	winter	3.040448850115488	3.9376832422173227e-4	0.0033112336355009303	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Enterobacteriaceae	LEfSe	winter	3.0395281472028306	3.833719641270919e-4	0.003273406770623631	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Hyphomicrobiales|f__Devosiaceae	LEfSe	winter	3.029516717753851	2.54993667955761e-4	0.002398669249414362	**
+autumn - summer - winter	d__Bacteria|p__Gemmatimonadota|c__BD2-11 terrestrial group|o__uncl. BD2-11 terrestrial group|f__uncl. BD2-11 terrestrial group	LEfSe	autumn	2.9921886862361937	1.2588093208570726e-4	0.0014257942307666844	**
+autumn - summer - winter	d__Bacteria|p__Campylobacterota|c__Campylobacteria|o__Campylobacterales|f__Sulfurimonadaceae	LEfSe	autumn	2.9909878064830018	3.3181427995728434e-4	0.0029702729899402066	**
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Barnesiellaceae	LEfSe	winter	2.9501726739660543	2.4032679343529377e-5	3.8108962959025155e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Planococcaceae	LEfSe	winter	2.944516302224056	3.525301061521262e-4	0.003105622363721112	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__UBA10353 marine group|f__uncl. UBA10353 marine group	LEfSe	autumn	2.940350730095257	9.384640163446262e-4	0.006510594113390844	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Oscillospirales|f__[Eubacterium] coprostanoligenes group	LEfSe	winter	2.934755095042153	2.2533423046493073e-6	8.458364316360629e-5	***
+autumn - summer - winter	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__p-251-o5	LEfSe	autumn	2.9221921079509467	7.969584210267028e-4	0.0057443106970106505	**
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Enterococcaceae	LEfSe	winter	2.9218520185776518	6.286074559611916e-5	7.900803212785711e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Rhodospirillales|f__uncl. Rhodospirillales	LEfSe	winter	2.8979096257602004	4.71929030119275e-6	1.3785295353484084e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Negativicutes|o__Veillonellales-Selenomonadales|f__Sporomusaceae	LEfSe	winter	2.8964038321796974	2.2953619277188523e-4	0.0022349576664630927	**
+autumn - summer - winter	d__Bacteria|p__Chloroflexota|c__Dehalococcoidia|o__SAR202 clade|f__uncl. SAR202 clade	LEfSe	autumn	2.892069547266792	9.827155591152167e-4	0.006651306528157869	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Kordiimonadales|f__uncl. Kordiimonadales	LEfSe	summer	2.8886753902323	3.692869233072116e-5	5.23388562052582e-4	***
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Nitrincolaceae	LEfSe	summer	2.8878297620646856	3.6280102936873314e-4	0.003146165176556983	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Coriobacteriia|o__Coriobacteriales|f__Eggerthellaceae	LEfSe	winter	2.8206566257265018	6.696341165972359e-6	1.6029455262429087e-4	***
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae	LEfSe	winter	2.8172422745764463	7.969584210267028e-4	0.0057443106970106505	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Burkholderiales|f__Alcaligenaceae	LEfSe	autumn	2.8138529219674693	1.6428191758532422e-4	0.0017203106464123573	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia|o__Acidimicrobiales|f__Acidimicrobiaceae	LEfSe	winter	2.8108689571722554	5.5678395024368845e-5	7.35750219964874e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Clostridia|o__Clostridia UCG-014|f__uncl. Clostridia UCG-014	LEfSe	winter	2.8083144432820046	2.723259342117134e-5	4.084889013175701e-4	***
+autumn - summer - winter	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Aerococcaceae	LEfSe	winter	2.769573932506265	6.295715719153184e-4	0.004721786789364888	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__MB-A2-108|o__uncl. MB-A2-108|f__uncl. MB-A2-108	LEfSe	winter	2.767018015000135	2.0489955916095474e-4	0.0020307009881130335	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Halomonadaceae	LEfSe	autumn	2.717988366638195	9.367038158546534e-4	0.006510594113390844	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__KI89A clade	LEfSe	summer	2.7046988190967043	0.0014267316895213234	0.009540193827522102	**
+autumn - summer - winter	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Streptosporangiales|f__Thermomonosporaceae	LEfSe	winter	2.7003593090928972	9.827155591152167e-4	0.006651306528157869	**
+autumn - summer - winter	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Parvibaculales|f__OCS116 clade	LEfSe	autumn	2.685230910582388	2.43412087648728e-4	0.0023292018731904144	**

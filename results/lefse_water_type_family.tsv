@@ -1,0 +1,27 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Pelagibacterales|f__Clade I	LEfSe	marine	4.644354139958466	2.756807765527458e-4	0.007650141549338696	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Burkholderiales|f__Comamonadaceae	LEfSe	freshwater	4.454731129837004	1.0588884853830757e-5	0.002093132878304888	**
+brackish - freshwater - marine	d__Archaea|p__Thermoplasmatota|c__Thermoplasmata|o__Marine Group II|f__uncl. Marine Group II	LEfSe	marine	4.210231916398161	1.5085642366161355e-5	0.002093132878304888	**
+brackish - freshwater - marine	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Cytophagales|f__Spirosomataceae	LEfSe	freshwater	4.140529878028869	1.2453067952242773e-5	0.002093132878304888	**
+brackish - freshwater - marine	d__Bacteria|p__Bacillota|c__Clostridia|o__Peptostreptococcales-Tissierellales|f__Peptostreptococcaceae	LEfSe	freshwater	3.8784639817874513	6.804472520807885e-5	0.004196091387831529	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Rickettsiellales|f__Rickettsiellaceae	LEfSe	freshwater	3.8741986701057445	2.749423966547424e-4	0.007650141549338696	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Burkholderiales|f__Rhodocyclaceae	LEfSe	freshwater	3.8297502127835976	3.315256308739009e-5	0.0032540053756466487	**
+brackish - freshwater - marine	d__Bacteria|p__Actinomycetota|c__Acidimicrobiia|o__Actinomarinales|f__Actinomarinaceae	LEfSe	marine	3.812170973256218	6.40477055574742e-5	0.004196091387831529	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__SAR86 clade	LEfSe	marine	3.793483008343574	1.4449497946431434e-4	0.005346314240179631	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudohongiellaceae	LEfSe	marine	3.775633014564557	3.7524514165767156e-4	0.008677543900833655	**
+brackish - freshwater - marine	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Frankiales|f__Sporichthyaceae	LEfSe	freshwater	3.7510376289455003	3.571317732576806e-4	0.008641226183342763	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Alphaproteobacteria|o__Pelagibacterales|f__Clade II	LEfSe	marine	3.570559498002231	4.370159612867313e-4	0.009633985489741974	**
+brackish - freshwater - marine	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Micrococcales|f__Intrasporangiaceae	LEfSe	freshwater	3.5125725653911832	1.6727681107056791e-4	0.005628718540842106	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Porticoccaceae	LEfSe	marine	3.4180458489242187	1.0885468952686139e-4	0.005339967326179557	**
+brackish - freshwater - marine	d__Bacteria|p__Bacillota|c__Clostridia|o__Clostridiales|f__Clostridiaceae	LEfSe	freshwater	3.4061825846713	3.5810486885924967e-4	0.008641226183342763	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Cellvibrionaceae	LEfSe	freshwater	3.4039476867641434	3.2510661336143497e-4	0.008592103353123638	**
+brackish - freshwater - marine	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Chitinophagales|f__Chitinophagaceae	LEfSe	freshwater	3.3857185731159936	1.3046754922978153e-6	7.240948982252875e-4	***
+brackish - freshwater - marine	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales|f__Verrucomicrobiaceae	LEfSe	freshwater	3.38089920858865	8.610113652786122e-5	0.004778613077296298	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Methylococcales|f__Cycloclasticaceae	LEfSe	marine	3.2645032781339554	1.2211860670970835e-4	0.005339967326179557	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Lysobacterales|f__Lysobacteraceae	LEfSe	freshwater	3.2163329651070107	5.549362413606406e-5	0.004196091387831529	**
+brackish - freshwater - marine	d__Bacteria|p__Marinimicrobia (SAR406 clade)|c__uncl. Marinimicrobia (SAR406 clade)|o__uncl. Marinimicrobia (SAR406 clade)|f__uncl. Marinimicrobia (SAR406 clade)	LEfSe	marine	3.074184196738089	1.3609275086240877e-4	0.005346314240179631	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__OM182 clade	LEfSe	marine	3.025693317813888	1.2508031574834998e-4	0.005339967326179557	**
+brackish - freshwater - marine	d__Bacteria|p__Thermodesulfobacteriota|c__Desulfuromonadia|o__Desulfuromonadales|f__Sva1033	LEfSe	brackish	2.930996167105747	3.517843649347728e-5	0.0032540053756466487	**
+brackish - freshwater - marine	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Steroidobacterales|f__Steroidobacteraceae	LEfSe	freshwater	2.92469999701065	4.51321842762687e-4	0.009633985489741974	**
+brackish - freshwater - marine	d__Bacteria|p__Planctomycetota|c__Planctomycetes|o__Isosphaerales|f__Isosphaeraceae	LEfSe	freshwater	2.837502041039866	2.4287852970981383e-4	0.007488754666052593	**
+brackish - freshwater - marine	d__Bacteria|p__Thermodesulfobacteriota|c__Syntrophobacteria|o__Syntrophobacterales|f__uncl. Syntrophobacterales	LEfSe	brackish	2.7964037273157727	1.7241119854831676e-4	0.005628718540842106	**

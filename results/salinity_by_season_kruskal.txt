@@ -1,0 +1,6 @@
+
+	Kruskal-Wallis rank sum test
+
+data:  salinity by season
+Kruskal-Wallis chi-squared = 6.8898, df = 2, p-value = 0.03191
+
